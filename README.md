@@ -103,3 +103,7 @@ Android sí publica `presentationTimeUs`. iOS no. El número del HUD es honesto 
 ## Qué no está
 
 No hay SDK web de cámara. No hay scrape de Meta AI. No hay UIKit fuera de `FrameSurface`. No hay App Store. No hay foto ni grabación. El sample oficial de Meta sí las tiene si las necesitas después.
+
+## Licencia
+
+MIT License. Ver [LICENSE](LICENSE).
